@@ -3,6 +3,8 @@ import java.time.Instant;
 
 public class RandomString {
     public static void main(String[] args) throws InterruptedException {
+
+        //Declared configurations for deployment already in 1.1
         String randomString = UUID.randomUUID().toString();
 
         while (true) {
